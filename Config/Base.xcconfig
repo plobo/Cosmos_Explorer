@@ -1,0 +1,7 @@
+// Base configuration shared by all targets.
+// Override NASA_API_KEY locally by creating Config/Secrets.xcconfig (gitignored)
+// from Config/Secrets.template.xcconfig.
+
+NASA_API_KEY = DEMO_KEY
+
+#include? "Secrets.xcconfig"
