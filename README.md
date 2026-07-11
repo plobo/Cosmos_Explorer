@@ -2,6 +2,13 @@
 
 A production-quality SwiftUI app for exploring NASA's universe — built to showcase **Swift 6 strict concurrency**, **Clean Architecture with a plugin-based provider layer**, **Objective-C interoperability**, **Core Data + Core ML personalization**, and **seven NASA APIs** in one cohesive product.
 
+## Screenshots
+
+| Explore | Gallery | Videos |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/explore.png" width="260" alt="Explore tab with universal search, today's Astronomy Picture of the Day, and Asteroid Watch" /> | <img src="docs/screenshots/gallery.png" width="260" alt="Gallery tab browsing James Webb Space Telescope imagery in an infinite-scroll grid" /> | <img src="docs/screenshots/videos.png" width="260" alt="Videos tab with launch footage topics, streamed natively with AVPlayer" /> |
+| Universal search, today's APOD, Asteroid Watch (NeoWs), space weather (DONKI) | Six categories, infinite scroll, two-tier image cache with prefetching | Topic browsing with native AVPlayer streaming of NASA MP4 renditions |
+
 ## Features
 
 - **🔍 Explore** — universal search with local intent classification: "Mars" opens the Planet Explorer, "Apollo 11" the Mission Explorer (curated crew + timeline), "Perseverance" routes to Mars. Includes today's APOD, Asteroid Watch (NeoWs), and space weather (DONKI).

@@ -27,6 +27,12 @@ final class GalleryViewModel {
     init(container: AppContainer) {
         self.useCase = container.galleryUseCase
         self.prefetcher = ImagePrefetcher()
+        // Automation hook: `-galleryCategory "James Webb"` preselects a
+        // category at launch (no didSet fires from init assignments).
+        if let raw = UserDefaults.standard.string(forKey: "galleryCategory"),
+           let preselected = GalleryCategory(rawValue: raw) {
+            category = preselected
+        }
     }
 
     func loadInitial() async {
